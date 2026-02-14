@@ -56,12 +56,8 @@ export default function HomePage() {
   return (
     <div className="flex min-h-[60vh] flex-col items-center justify-center px-4 text-center">
       <h1 className="text-4xl font-bold tracking-tight text-balance">
-        Home Page Under Construction
+        Hi there, this is a wiblo website
       </h1>
-      <p className="mt-4 max-w-md text-lg text-muted-foreground">
-        This page is being customized for your business. Ask the AI to build
-        your home page with your brand and content.
-      </p>
     </div>
   )
 }
